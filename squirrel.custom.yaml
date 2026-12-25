@@ -1,0 +1,36 @@
+# 鼠须管使用 0xAABBGGRR，色值与小狼毫 zjMoonlight 的 RGBA 对应。
+patch:
+  "style/color_scheme": zjMoonlight
+  "style/color_scheme_dark": zjMoonlight
+  "preset_color_schemes/zjMoonlight":
+    name: "zjMoonlight／zj月光"
+    color_space: srgb
+    candidate_list_layout: linear
+    text_orientation: horizontal
+    candidate_format: "[label] [candidate] [comment]"
+    inline_preedit: true
+    inline_candidate: false
+    font_face: ""
+    font_point: 16
+    label_font_face: "Times New Roman"
+    label_font_point: 13
+    comment_font_face: "PingFang SC"
+    comment_font_point: 11
+    corner_radius: 10
+    hilited_corner_radius: 7
+    border_width: 1
+    border_height: 1
+    shadow_size: 6
+    translucency: false
+    back_color: 0xF2271811
+    border_color: 0xFF5F3A1E
+    text_color: 0xFFEBE7E5
+    candidate_text_color: 0xFFEBE7E5
+    label_color: 0xFFB8A493
+    comment_text_color: 0xFFA58D7C
+    hilited_text_color: 0xFFFFFFFF
+    hilited_back_color: 0xFF3B291E
+    hilited_candidate_back_color: 0xE6EB6325
+    hilited_candidate_text_color: 0xFFFFFFFF
+    hilited_candidate_label_color: 0xFFFEEADB
+    hilited_comment_text_color: 0xFFFEDBBF

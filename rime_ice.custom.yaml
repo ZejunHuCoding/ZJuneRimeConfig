@@ -18,7 +18,8 @@ patch:
   "translator/spelling_hints": 8
 
   # Optional: custom_phrase priority.
-  # Larger value means custom_phrase.txt entries are more likely to appear at the top.
+  # Larger value means zj_custom_phrase.txt entries are more likely to appear at the top.
+  "custom_phrase/user_dict": zj_custom_phrase
   "custom_phrase/initial_quality": 99
 
   # Candidate filters; automatic spacing is disabled.
@@ -37,7 +38,7 @@ patch:
 
     # Automatic spacing disabled on 2026-11-13; uncomment to restore.
     # - lua_filter@*en_spacer
-    # - lua_filter@*cn_en_spacer
+    # - lua_filter@*zj_cn_en_spacer
 
     # Keep uniquifier last to remove duplicate candidates after all filters.
     - uniquifier

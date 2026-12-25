@@ -1,5 +1,5 @@
 -- 中↔英/数字 自动补空格（稳健精简版：多字节中文标点与CJK扩展兼容）
--- 放置：engine/filters 倒数第二个  - lua_filter@cn_en_spacer
+-- 放置：engine/filters 倒数第二个  - lua_filter@*zj_cn_en_spacer
 
 local F = {}
 

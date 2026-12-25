@@ -1,9 +1,4 @@
-customization:
-  distribution_code_name: Weasel
-  distribution_version: 0.17.4
-  generator: "Rime::SwitcherSettings"
-  modified_time: "Tue Jun  2 12:53:18 2026"
-  rime_version: 1.13.1
+# Windows 小狼毫和 macOS 鼠须管共用的候选数和方案顺序。
 patch:
   "menu/page_size": 9
   schema_list:

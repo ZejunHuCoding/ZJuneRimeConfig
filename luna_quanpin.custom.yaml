@@ -1,0 +1,3 @@
+# 与雾凇拼音共用手工维护的固定短语，保留朙月全拼原有的排序权重。
+patch:
+  "custom_phrase/user_dict": zj_custom_phrase
