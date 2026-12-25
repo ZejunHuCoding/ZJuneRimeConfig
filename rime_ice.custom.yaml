@@ -1,7 +1,7 @@
 # Rime Ice schema customization
 # encoding: utf-8
 # File: rime_ice.custom.yaml
-# Scope: schema-specific behavior for ÎíÚ¡Æ´Òô, not Weasel UI skin.
+# Scope: schema-specific behavior for é›¾å‡‡æ‹¼éŸ³, not Weasel UI skin.
 
 patch:
   # Candidate count for rime_ice only.
@@ -21,7 +21,7 @@ patch:
   # Larger value means custom_phrase.txt entries are more likely to appear at the top.
   "custom_phrase/initial_quality": 99
 
-  # Enable Lua filters for English spacing and Chinese-English spacing.
+  # Candidate filters; automatic spacing is disabled.
   # These belong to schema-level candidate/text processing, not Weasel UI.
   "engine/filters":
     - lua_filter@*corrector
@@ -35,9 +35,9 @@ patch:
     - simplifier@traditionalize
     - lua_filter@*search@radical_pinyin
 
-    # Added spacing filters
-    - lua_filter@*en_spacer
-    - lua_filter@*cn_en_spacer
+    # Automatic spacing disabled on 2026-11-13; uncomment to restore.
+    # - lua_filter@*en_spacer
+    # - lua_filter@*cn_en_spacer
 
     # Keep uniquifier last to remove duplicate candidates after all filters.
     - uniquifier

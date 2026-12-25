@@ -1,0 +1,13 @@
+# Rime local state and learned vocabulary
+/build/
+/sync/
+*.userdb/
+*.userdb.*
+/installation.yaml
+/user.yaml
+
+# Backups and logs
+*.bak
+*.bak-*
+*.log
+*.tmp
